@@ -22,7 +22,6 @@ struct Developer {
 
 inline constexpr Developer me{};
 
-// C++ first. Enforced at compile time.
 static_assert(me.languages.front() == "C++");
 ```
 
