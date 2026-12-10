@@ -1,84 +1,82 @@
-<div align="center">
+<img src="./profile/banner.svg" width="100%" alt="LonleyOnly1" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0077ff,100:00d4ff&height=200&section=header&text=LonleyOnly&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Systems%20Programmer&descAlignY=60&descSize=16" width="100%" />
+Building software. Exploring systems. Breaking limits.
 
-### Building software. Exploring systems. Breaking limits.
-
-[![GitHub](https://img.shields.io/badge/GitHub-LonleyOnly-181717?style=for-the-badge&logo=github)](https://github.com/LonleyOnly)
-
-</div>
-
----
-
-## `$ whoami`
+## `$ cat whoami.hpp`
 
 ```cpp
-class Developer {
-public:
-    string username = "LonleyOnly";
-    string role = "Software Developer";
+#pragma once
+#include <array>
+#include <string_view>
 
-    vector<string> languages = {
-        "C++", "Lua", "Python",
-        "JavaScript", "Rust"
-    };
+struct Developer {
+    std::string_view handle   = "LonleyOnly1";
+    std::string_view role     = "Software Developer & Systems Programmer";
+    std::string_view building = "tools, experiments & developer utilities";
 
-    vector<string> interests = {
-        "Systems Programming",
-        "Reverse Engineering",
-        "Game Development",
-        "Automation",
-        "Software Engineering"
+    std::array<std::string_view, 5> languages {
+        "C++", "Lua", "Python", "JavaScript", "Rust"
     };
+    std::array<std::string_view, 2> platforms { "Linux", "Windows" };
 };
+
+inline constexpr Developer me{};
+
+// C++ first. Enforced at compile time.
+static_assert(me.languages.front() == "C++");
 ```
 
-- 💻 Passionate about software development and low-level programming.
-- ⚙️ Interested in system internals and performance optimization.
-- 🔬 Exploring reverse engineering and software architecture.
-- 🚀 Building tools, experiments and developer utilities.
-- 🧠 Always learning something new.
+## `$ ps -u LonleyOnly1`
 
-## `$ tech --stack`
+```text
+  PID STAT  COMMAND                DESCRIPTION
+    1 Rs    always_learning        init: every other process forks from here
+ 1337 R<    systems_programming    low-level dev, system internals, performance
+ 1338 R<    reverse_engineering    binary & software analysis
+ 1339 R+    game_development       game scripting & tooling
+ 1340 Rl    automation             developer utilities & experiments
+ 1341 R     software_engineering   architecture & optimization
+```
 
-<div align="center">
+## `$ ls ~/toolchain`
 
-### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,lua,py,js,rust&theme=dark" alt="C++, Lua, Python, JavaScript, Rust" /><br />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux,windows&theme=dark" alt="Git, GitHub, VS Code, Visual Studio, Linux, Windows" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=cpp,lua,python,js,rust" />
+## `$ git log --stat --graph`
 
-### Tools & Technologies
+<p>
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux,windows" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LonleyOnly1/LonleyOnly1/HEAD/profile/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LonleyOnly1/LonleyOnly1/HEAD/profile/snake.svg" />
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/LonleyOnly1/LonleyOnly1/HEAD/profile/snake.svg" />
+</picture>
 
-</div>
+## `$ objdump -d -M intel ./LonleyOnly1`
 
-## `$ interests --list`
+```objdump
+./LonleyOnly1:     file format elf64-x86-64
 
-| Field | Focus |
-|---|---|
-| Systems Programming | Low-level development |
-| Reverse Engineering | Binary & software analysis |
-| Game Development | Game scripting & tools |
-| Automation | Developer utilities |
-| Software Engineering | Architecture & optimization |
+Disassembly of section .text:
 
-## `$ github --stats`
+0000000000401000 <_start>:
+  401000:       31 db                   xor    ebx,ebx
 
-<div align="center">
+0000000000401002 <evolve>:
+  401002:       e8 19 00 00 00          call   401020 <think_deeply>
+  401007:       e8 24 00 00 00          call   401030 <build_efficiently>
+  40100c:       48 ff c3                inc    rbx
+  40100f:       eb f1                   jmp    401002 <evolve>
+```
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=LonleyOnly&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&icon_color=0077FF&text_color=FFFFFF" />
+> **Code is not just written. It’s engineered.**
+>
+> Think deeply. Build efficiently. Keep evolving.
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LonleyOnly&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&text_color=FFFFFF" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=LonleyOnly&theme=tokyonight&hide_border=true&background=050816&ring=00D4FF&fire=0077FF&currStreakLabel=00D4FF" />
-
-</div>
-
-### "Code is not just written. It's engineered."
-
-**Think deeply. Build efficiently. Keep evolving.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:0077ff,100:050816&height=120&section=footer" width="100%" />
-
-</div>
+<img src="https://komarev.com/ghpvc/?username=LonleyOnly1&label=profile%20views&color=0077ff&style=flat-square" alt="Profile views" />
