@@ -1,4 +1,4 @@
-<img src="./profile/banner.svg" width="100%" alt="LonleyOnly1" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0077ff,100:00d4ff&height=200&section=header&text=LonleyOnly1&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Systems%20Programmer&descAlignY=60&descSize=16" width="100%" />
 
 Building software. Exploring systems. Breaking limits.
 
