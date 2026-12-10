@@ -75,10 +75,6 @@ public:
 
 </div>
 
-## `$ motto`
-
-<div align="center">
-
 ### "Code is not just written. It's engineered."
 
 **Think deeply. Build efficiently. Keep evolving.**
